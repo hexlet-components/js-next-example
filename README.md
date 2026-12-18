@@ -1,3 +1,21 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-next-example">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
+# Каталог городских мероприятий на Next.js
+
+[![CI](https://github.com/hexlet-components/js-next-example/actions/workflows/ci.yml/badge.svg)](https://github.com/hexlet-components/js-next-example/actions/workflows/ci.yml)
+[![Check](https://github.com/hexlet-components/js-next-example/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/js-next-example/actions/workflows/check.yml)
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-next-example), образовательного проекта.
+
 Каталог городских мероприятий на Next.js для [курса «JS: Next» на Хекслете](https://ru.hexlet.io/courses/js-next). Приложение показывает события, сохраняет условия поиска в URL, принимает заявки и разрешает организатору менять только свои события.
 
 ## Требования
